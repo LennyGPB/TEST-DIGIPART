@@ -1,0 +1,379 @@
+﻿{
+    "IdProduct": "7939",
+    "Active": 1,
+    "Reference": "CARVIN1199-FLEURROUGE",
+    "Brand": {
+        "status": "error",
+        "message": "Brand ID not found for the product"
+    },
+    "Delivery": {
+        "Available": true,
+        "Type": "immediate",
+        "Time": {
+            "From": "08-12-2025",
+            "To": "11-12-2025"
+        },
+        "Width": {
+            "value": 0,
+            "unit": "cm"
+        },
+        "Height": {
+            "value": 0,
+            "unit": "cm"
+        },
+        "Depth": {
+            "value": 0,
+            "unit": "cm"
+        },
+        "Weight": {
+            "value": 0.6,
+            "unit": "kg"
+        }
+    },
+    "Description": {
+        "IdLang": 1,
+        "LanguageName": "Fran\u00e7ais",
+        "LanguageIsoCode": "FR",
+        "Title": "Chemise  en devore velours avec son debardeur-duo elegance",
+        "Description": "<ul><li>Sublimez votre silhouette avec cet ensemble chic et raffin\u00e9 compos\u00e9 d\u2019une chemise longue en voile imprim\u00e9 bleu nuit et d\u2019un d\u00e9bardeur en d\u00e9vor\u00e9 velours assorti. Une cr\u00e9ation pens\u00e9e pour allier \u00e9l\u00e9gance, modernit\u00e9 et confort au quotidien.</li></ul><p>&nbsp;</p><ul><li>La chemise, l\u00e9g\u00e8rement transparente, d\u00e9voile un voile fluide aux motifs bleu royal et noir, offrant un jeu de textures sophistiqu\u00e9. Son col classique et sa coupe ample allongent la silhouette tout en apportant une touche de f\u00e9minit\u00e9.</li><li>Le d\u00e9bardeur en jersey viscose lycra, doux et lumineux</li><li>Cet ensemble est id\u00e9al pour sublimer vos tenues du soir, vos sorties habill\u00e9es ou vos moments o\u00f9 vous souhaitez vous sentir belle sans compromis.</li></ul><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><h2>&nbsp;</h2><p>&nbsp;</p><p>&nbsp;</p><ul><li>Ensemble 2 pi\u00e8ces : chemise fluide + d\u00e9bardeur en jersey lycra</li><li>Motif bleu nuit profond, chic et lumineux</li><li>Voile transparent l\u00e9ger, confortable et \u00e9l\u00e9gant</li><li>Coupe flatteuse grande taille Jean-Marc Philippe</li><li>Confort absolu, libert\u00e9 de mouvement</li><li>Se porte aussi bien ensemble que s\u00e9par\u00e9ment</li><li>Parfait pour des looks habill\u00e9s ou pour moderniser un pantalon noir</li></ul><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><h2>&nbsp;</h2>",
+        "DescriptionShort": "<h3><strong>Composition et entretien :</strong></h3><ul><li>Composition : 100 % polyester</li><li>doublure :95 % viscose 5 % elasthane</li><li>Lavable en machine en suivant les instructions disponibles sur le produit.</li></ul><h3><strong>Taille et coupe :</strong></h3><ul><li>Longueur : cm en taille 2(42/44).</li><li>Le mod\u00e8le mesure 1,80 m.</li></ul><h3><strong>Fabrication :</strong></h3><ul><li>V\u00eatement grande taille fabriqu\u00e9&nbsp;en France.</li><li>Disponible&nbsp;de la taille 2(42/44) \u00e0 la taille 8(54/56).</li></ul>"
+    },
+    "Media": {
+        "Images": {
+            "product_small": [
+                {
+                    "Src": "https://cdn.jeanmarcphilippe.com/upload/p/7939/98452/chemise--en-devore-velours-avec-son-debardeur-duo-elegance-7939-98452-product_small.webp",
+                    "Position": 0,
+                    "Width": 375,
+                    "Height": 563,
+                    "Cover": false,
+                    "Ghost": false
+                },
+                {
+                    "Src": "https://cdn.jeanmarcphilippe.com/upload/p/7939/98324/chemise--en-devore-velours-avec-son-debardeur-duo-elegance-7939-98324-product_small.webp",
+                    "Position": 2,
+                    "Width": 375,
+                    "Height": 563,
+                    "Cover": false,
+                    "Ghost": false
+                },
+                {
+                    "Src": "https://cdn.jeanmarcphilippe.com/upload/p/7939/98323/chemise--en-devore-velours-avec-son-debardeur-duo-elegance-7939-98323-product_small.webp",
+                    "Position": 3,
+                    "Width": 375,
+                    "Height": 563,
+                    "Cover": false,
+                    "Ghost": false
+                }
+            ],
+            "product_xsmall": [
+                {
+                    "Src": "https://cdn.jeanmarcphilippe.com/upload/p/7939/98452/chemise--en-devore-velours-avec-son-debardeur-duo-elegance-7939-98452-product_xsmall.webp",
+                    "Position": 0,
+                    "Width": 150,
+                    "Height": 225,
+                    "Cover": false,
+                    "Ghost": false
+                },
+                {
+                    "Src": "https://cdn.jeanmarcphilippe.com/upload/p/7939/98324/chemise--en-devore-velours-avec-son-debardeur-duo-elegance-7939-98324-product_xsmall.webp",
+                    "Position": 2,
+                    "Width": 150,
+                    "Height": 225,
+                    "Cover": false,
+                    "Ghost": false
+                },
+                {
+                    "Src": "https://cdn.jeanmarcphilippe.com/upload/p/7939/98323/chemise--en-devore-velours-avec-son-debardeur-duo-elegance-7939-98323-product_xsmall.webp",
+                    "Position": 3,
+                    "Width": 150,
+                    "Height": 225,
+                    "Cover": false,
+                    "Ghost": false
+                }
+            ],
+            "product_xlarge": [
+                {
+                    "Src": "https://cdn.jeanmarcphilippe.com/upload/p/7939/98452/chemise--en-devore-velours-avec-son-debardeur-duo-elegance-7939-98452-product_xlarge.webp",
+                    "Position": 0,
+                    "Width": 3000,
+                    "Height": 4500,
+                    "Cover": false,
+                    "Ghost": false
+                },
+                {
+                    "Src": "https://cdn.jeanmarcphilippe.com/upload/p/7939/98324/chemise--en-devore-velours-avec-son-debardeur-duo-elegance-7939-98324-product_xlarge.webp",
+                    "Position": 2,
+                    "Width": 3000,
+                    "Height": 4500,
+                    "Cover": false,
+                    "Ghost": false
+                },
+                {
+                    "Src": "https://cdn.jeanmarcphilippe.com/upload/p/7939/98323/chemise--en-devore-velours-avec-son-debardeur-duo-elegance-7939-98323-product_xlarge.webp",
+                    "Position": 3,
+                    "Width": 3000,
+                    "Height": 4500,
+                    "Cover": false,
+                    "Ghost": false
+                }
+            ],
+            "product_large": [
+                {
+                    "Src": "https://cdn.jeanmarcphilippe.com/upload/p/7939/98452/chemise--en-devore-velours-avec-son-debardeur-duo-elegance-7939-98452-product_large.webp",
+                    "Position": 0,
+                    "Width": 1500,
+                    "Height": 2250,
+                    "Cover": false,
+                    "Ghost": false
+                },
+                {
+                    "Src": "https://cdn.jeanmarcphilippe.com/upload/p/7939/98324/chemise--en-devore-velours-avec-son-debardeur-duo-elegance-7939-98324-product_large.webp",
+                    "Position": 2,
+                    "Width": 1500,
+                    "Height": 2250,
+                    "Cover": false,
+                    "Ghost": false
+                },
+                {
+                    "Src": "https://cdn.jeanmarcphilippe.com/upload/p/7939/98323/chemise--en-devore-velours-avec-son-debardeur-duo-elegance-7939-98323-product_large.webp",
+                    "Position": 3,
+                    "Width": 1500,
+                    "Height": 2250,
+                    "Cover": false,
+                    "Ghost": false
+                }
+            ],
+            "product_medium": [
+                {
+                    "Src": "https://cdn.jeanmarcphilippe.com/upload/p/7939/98452/chemise--en-devore-velours-avec-son-debardeur-duo-elegance-7939-98452-product_medium.webp",
+                    "Position": 0,
+                    "Width": 750,
+                    "Height": 1125,
+                    "Cover": false,
+                    "Ghost": false
+                },
+                {
+                    "Src": "https://cdn.jeanmarcphilippe.com/upload/p/7939/98324/chemise--en-devore-velours-avec-son-debardeur-duo-elegance-7939-98324-product_medium.webp",
+                    "Position": 2,
+                    "Width": 750,
+                    "Height": 1125,
+                    "Cover": false,
+                    "Ghost": false
+                },
+                {
+                    "Src": "https://cdn.jeanmarcphilippe.com/upload/p/7939/98323/chemise--en-devore-velours-avec-son-debardeur-duo-elegance-7939-98323-product_medium.webp",
+                    "Position": 3,
+                    "Width": 750,
+                    "Height": 1125,
+                    "Cover": false,
+                    "Ghost": false
+                }
+            ]
+        },
+        "Videos": null
+    },
+    "Price": {
+        "Currency": {
+            "CurrencyConversionRate": 1,
+            "CurrencyIsoCode": "EUR"
+        },
+        "RegularPrice": {
+            "PriceTaxExcl": 115.83,
+            "PriceTaxIncl": 139
+        }
+    },
+    "SEO": {
+        "LanguageIsoCode": "FR",
+        "MetaTitle": "Chemise  en devore velours avec son debardeur-duo elegance",
+        "MetaDescription": "Sublimez votre silhouette avec cet ensemble chic et raffin\u00e9 compos\u00e9 d\u2019une chemise longue en voile imprim\u00e9 bleu nuit et d\u2019un d\u00e9bardeur en d\u00e9vor\u00e9",
+        "URL": "chemise-en-devore-velours-avec-son-debardeur-duo-elegance-7939"
+    },
+    "Category": {
+        "Main": {
+            "IdCategory": 293,
+            "SEO": null
+        }
+    },
+    "Relationship": {
+        "Type": "Parent",
+        "Parent": {
+            "IdProduct": 7939
+        },
+        "Child": [
+            {
+                "IdProduct": 7923,
+                "Media": {
+                    "Images": {
+                        "product_xsmall": [
+                            {
+                                "Src": "https://cdn.jeanmarcphilippe.com/upload/p/7923/97997/carvin1199-fleurroyal-7923-97997-product_xsmall.webp",
+                                "Position": 2,
+                                "Width": 150,
+                                "Height": 225,
+                                "Cover": false,
+                                "Ghost": false
+                            }
+                        ]
+                    },
+                    "Videos": null
+                },
+                "SEO": {
+                    "LanguageIsoCode": "FR",
+                    "MetaTitle": "Chemise  en devore velours avec son debardeur-duo elegance",
+                    "MetaDescription": "Sublimez votre silhouette avec cet ensemble chic et raffin\u00e9 compos\u00e9 d\u2019une chemise longue en voile imprim\u00e9 bleu nuit et d\u2019un d\u00e9bardeur en &nbsp;viscose",
+                    "URL": "chemise-en-devore-velours-avec-son-debardeur-duo-elegance-7923"
+                },
+                "Category": {
+                    "Main": {
+                        "IdCategory": 293,
+                        "SEO": null
+                    }
+                }
+            },
+            {
+                "IdProduct": 7940,
+                "Media": {
+                    "Images": {
+                        "product_xsmall": [
+                            {
+                                "Src": "https://cdn.jeanmarcphilippe.com/upload/p/7940/98227/carvin1199-fleurvert-7940-98227-product_xsmall.webp",
+                                "Position": 0,
+                                "Width": 150,
+                                "Height": 225,
+                                "Cover": false,
+                                "Ghost": false
+                            }
+                        ]
+                    },
+                    "Videos": null
+                },
+                "SEO": {
+                    "LanguageIsoCode": "FR",
+                    "MetaTitle": "Chemise  en devore velours avec son debardeur-duo elegance",
+                    "MetaDescription": "Sublimez votre silhouette avec cet ensemble chic et raffin\u00e9 compos\u00e9 d\u2019une chemise longue en voile imprim\u00e9 bleu nuit et d\u2019un d\u00e9bardeur en d\u00e9vor\u00e9",
+                    "URL": "chemise-en-devore-velours-avec-son-debardeur-duo-elegance-7940"
+                },
+                "Category": {
+                    "Main": {
+                        "IdCategory": 293,
+                        "SEO": null
+                    }
+                }
+            },
+            {
+                "IdProduct": 7939,
+                "Media": {
+                    "Images": {
+                        "product_xsmall": [
+                            {
+                                "Src": "https://cdn.jeanmarcphilippe.com/upload/p/7939/98452/chemise--en-devore-velours-avec-son-debardeur-duo-elegance-7939-98452-product_xsmall.webp",
+                                "Position": 0,
+                                "Width": 150,
+                                "Height": 225,
+                                "Cover": false,
+                                "Ghost": false
+                            }
+                        ]
+                    },
+                    "Videos": null
+                },
+                "SEO": {
+                    "LanguageIsoCode": "FR",
+                    "MetaTitle": "Chemise  en devore velours avec son debardeur-duo elegance",
+                    "MetaDescription": "Sublimez votre silhouette avec cet ensemble chic et raffin\u00e9 compos\u00e9 d\u2019une chemise longue en voile imprim\u00e9 bleu nuit et d\u2019un d\u00e9bardeur en d\u00e9vor\u00e9",
+                    "URL": "chemise-en-devore-velours-avec-son-debardeur-duo-elegance-7939"
+                },
+                "Category": {
+                    "Main": {
+                        "IdCategory": 293,
+                        "SEO": null
+                    }
+                }
+            }
+        ]
+    },
+    "Variant": [
+        {
+            "EAN13": 3701338105104,
+            "Quantity": 8,
+            "Available": true,
+            "Combination": {
+                "IdProductAttribute": 31018,
+                "Attributes": [
+                    {
+                        "LanguageIsoCode": "FR",
+                        "AttributeName": "Rouge",
+                        "GroupName": "Color"
+                    },
+                    {
+                        "LanguageIsoCode": "FR",
+                        "AttributeName": "2(42/44)",
+                        "GroupName": "Size"
+                    }
+                ]
+            }
+        },
+        {
+            "EAN13": 3701338105111,
+            "Quantity": 13,
+            "Available": true,
+            "Combination": {
+                "IdProductAttribute": 31019,
+                "Attributes": [
+                    {
+                        "LanguageIsoCode": "FR",
+                        "AttributeName": "Rouge",
+                        "GroupName": "Color"
+                    },
+                    {
+                        "LanguageIsoCode": "FR",
+                        "AttributeName": "4(46/48)",
+                        "GroupName": "Size"
+                    }
+                ]
+            }
+        },
+        {
+            "EAN13": 3701338105128,
+            "Quantity": 13,
+            "Available": true,
+            "Combination": {
+                "IdProductAttribute": 31020,
+                "Attributes": [
+                    {
+                        "LanguageIsoCode": "FR",
+                        "AttributeName": "Rouge",
+                        "GroupName": "Color"
+                    },
+                    {
+                        "LanguageIsoCode": "FR",
+                        "AttributeName": "6(50/52)",
+                        "GroupName": "Size"
+                    }
+                ]
+            }
+        },
+        {
+            "EAN13": 3701338105135,
+            "Quantity": 13,
+            "Available": true,
+            "Combination": {
+                "IdProductAttribute": 31021,
+                "Attributes": [
+                    {
+                        "LanguageIsoCode": "FR",
+                        "AttributeName": "Rouge",
+                        "GroupName": "Color"
+                    },
+                    {
+                        "LanguageIsoCode": "FR",
+                        "AttributeName": "8(54/56)",
+                        "GroupName": "Size"
+                    }
+                ]
+            }
+        }
+    ],
+    "Association": true
+}
